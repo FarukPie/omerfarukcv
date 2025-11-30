@@ -5,7 +5,7 @@ import TechStackCard, { TechItem } from "@/components/TechStackCard";
 import Navigation from "@/components/Navigation";
 import Scene from "@/components/Scene";
 import ParticleSphere from "@/components/ParticleSphere";
-import LanguageSwitcher from "@/components/LanguageSwitcher";
+
 import { useLanguage } from "@/contexts/LanguageContext";
 import {
     Code2,
@@ -46,55 +46,55 @@ export default function TechStackPage() {
         {
             title: t('pages.stack.categories.frontend'),
             technologies: [
-                { name: "React", icon: Code2, proficiency: getProficiency('expert') },
-                { name: "Next.js", icon: Box, proficiency: getProficiency('expert') },
-                { name: "TypeScript", icon: FileJson, proficiency: getProficiency('expert') },
-                { name: "JavaScript", icon: FileJson, proficiency: getProficiency('expert') },
-                { name: "HTML5", icon: Layout, proficiency: getProficiency('expert') },
-                { name: "CSS3 / SCSS", icon: Puzzle, proficiency: getProficiency('expert') },
+                { name: "React", icon: Code2, proficiency: getProficiency('advanced') },
+                { name: "Next.js", icon: Box, proficiency: getProficiency('advanced') },
+                { name: "TypeScript", icon: FileJson, proficiency: getProficiency('advanced') },
+                { name: "JavaScript", icon: FileJson, proficiency: getProficiency('advanced') },
+                { name: "HTML5", icon: Layout, proficiency: getProficiency('advanced') },
+                { name: "CSS3 / SCSS", icon: Puzzle, proficiency: getProficiency('advanced') },
                 { name: "Tailwind CSS", icon: Puzzle, proficiency: getProficiency('advanced') },
-                { name: "Three.js", icon: Boxes, proficiency: getProficiency('advanced') },
+                { name: "Three.js", icon: Boxes, proficiency: getProficiency('intermediate') },
             ],
         },
         {
             title: t('pages.stack.categories.backend'),
             technologies: [
-                { name: ".NET Core", icon: Server, proficiency: getProficiency('expert') },
-                { name: "C#", icon: Code2, proficiency: getProficiency('expert') },
-                { name: "ASP.NET MVC", icon: Globe, proficiency: getProficiency('expert') },
-                { name: "EF Core", icon: Database, proficiency: getProficiency('expert') },
-                { name: "Python", icon: Code2, proficiency: getProficiency('advanced') },
-                { name: "FastAPI", icon: Server, proficiency: getProficiency('advanced') },
-                { name: "Node.js", icon: Server, proficiency: getProficiency('advanced') },
-                { name: "REST APIs", icon: Cloud, proficiency: getProficiency('expert') },
+                { name: ".NET Core", icon: Server, proficiency: getProficiency('advanced') },
+                { name: "C#", icon: Code2, proficiency: getProficiency('advanced') },
+                { name: "ASP.NET MVC", icon: Globe, proficiency: getProficiency('advanced') },
+                { name: "EF Core", icon: Database, proficiency: getProficiency('advanced') },
+                { name: "Python", icon: Code2, proficiency: getProficiency('intermediate') },
+                { name: "FastAPI", icon: Server, proficiency: getProficiency('intermediate') },
+                { name: "Node.js", icon: Server, proficiency: getProficiency('intermediate') },
+                { name: "REST APIs", icon: Cloud, proficiency: getProficiency('advanced') },
             ],
         },
         {
             title: t('pages.stack.categories.mobile'),
             technologies: [
-                { name: "Flutter", icon: Smartphone, proficiency: getProficiency('advanced') },
-                { name: "Dart", icon: Code2, proficiency: getProficiency('advanced') },
+                { name: "Flutter", icon: Smartphone, proficiency: getProficiency('intermediate') },
+                { name: "Dart", icon: Code2, proficiency: getProficiency('intermediate') },
             ],
         },
         {
             title: t('pages.stack.categories.database'),
             technologies: [
-                { name: "PostgreSQL", icon: Database, proficiency: getProficiency('advanced') },
-                { name: "MS SQL Server", icon: Database, proficiency: getProficiency('advanced') },
+                { name: "PostgreSQL", icon: Database, proficiency: getProficiency('intermediate') },
+                { name: "MS SQL Server", icon: Database, proficiency: getProficiency('intermediate') },
                 { name: "Firebase", icon: Database, proficiency: getProficiency('intermediate') },
-                { name: "MongoDB", icon: Database, proficiency: getProficiency('advanced') },
+                { name: "MongoDB", icon: Database, proficiency: getProficiency('intermediate') },
                 { name: "Redis", icon: Database, proficiency: getProficiency('intermediate') },
             ],
         },
         {
             title: t('pages.stack.categories.devops'),
             technologies: [
-                { name: "Git / GitHub", icon: GitBranch, proficiency: getProficiency('expert') },
-                { name: "Docker", icon: Box, proficiency: getProficiency('advanced') },
-                { name: "CI/CD", icon: Terminal, proficiency: getProficiency('advanced') },
+                { name: "Git / GitHub", icon: GitBranch, proficiency: getProficiency('advanced') },
+                { name: "Docker", icon: Box, proficiency: getProficiency('intermediate') },
+                { name: "CI/CD", icon: Terminal, proficiency: getProficiency('intermediate') },
                 { name: "AWS", icon: Cloud, proficiency: getProficiency('intermediate') },
-                { name: "N-Layer Arch.", icon: Layers, proficiency: getProficiency('expert') },
-                { name: "Microservices", icon: Boxes, proficiency: getProficiency('advanced') },
+                { name: "N-Layer Arch.", icon: Layers, proficiency: getProficiency('advanced') },
+                { name: "Microservices", icon: Boxes, proficiency: getProficiency('intermediate') },
             ],
         },
     ];
@@ -114,8 +114,7 @@ export default function TechStackPage() {
                 <div className="absolute bottom-[-20%] left-[-10%] w-[60%] h-[60%] bg-cyan-900/10 rounded-full blur-[120px]" />
             </div>
 
-            {/* Language Switcher */}
-            <LanguageSwitcher />
+
 
             <div className="relative z-10 w-full flex justify-center px-6 py-24 pb-32">
                 <div className="w-full max-w-6xl">

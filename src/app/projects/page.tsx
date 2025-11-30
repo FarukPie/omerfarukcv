@@ -5,7 +5,7 @@ import ProjectCard, { Project } from "@/components/ProjectCard";
 import Navigation from "@/components/Navigation";
 import Scene from "@/components/Scene";
 import ParticleSphere from "@/components/ParticleSphere";
-import LanguageSwitcher from "@/components/LanguageSwitcher";
+
 import { useLanguage } from "@/contexts/LanguageContext";
 import { translations } from "@/locales";
 
@@ -43,8 +43,7 @@ export default function ProjectsPage() {
                 <div className="absolute bottom-[-20%] left-[-10%] w-[60%] h-[60%] bg-cyan-900/10 rounded-full blur-[120px]" />
             </div>
 
-            {/* Language Switcher */}
-            <LanguageSwitcher />
+
 
             <div className="relative z-10 w-full flex justify-center px-6 py-24 pb-32">
                 <div className="w-full max-w-7xl">

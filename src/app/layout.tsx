@@ -10,8 +10,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Omer Faruk | Senior Full Stack Developer",
-  description: "High-fidelity portfolio of Omer Faruk, demonstrating mastery of frontend architecture and 3D interactive design.",
+  title: "Ömer Faruk | Junior Full Stack Developer",
+  description: "",
 };
 
 export default function RootLayout({

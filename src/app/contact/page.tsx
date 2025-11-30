@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import Navigation from "@/components/Navigation";
 import Scene from "@/components/Scene";
 import ParticleSphere from "@/components/ParticleSphere";
-import LanguageSwitcher from "@/components/LanguageSwitcher";
+
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Mail, MapPin, Github, Linkedin, Instagram, Phone, Clock } from "lucide-react";
 
@@ -71,8 +71,7 @@ export default function ContactPage() {
                 <div className="absolute bottom-[-10%] right-[-10%] w-[60%] h-[60%] bg-cyan-900/20 rounded-full blur-[150px] animate-pulse" />
             </div>
 
-            {/* Language Switcher */}
-            <LanguageSwitcher />
+
 
             <div className="relative z-10 w-full min-h-screen flex flex-col items-center justify-center px-6">
                 <div className="w-full max-w-3xl">

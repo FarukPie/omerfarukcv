@@ -6,7 +6,7 @@ import ExperienceCard, { Experience } from "@/components/ExperienceCard";
 import Navigation from "@/components/Navigation";
 import Scene from "@/components/Scene";
 import ParticleSphere from "@/components/ParticleSphere";
-import LanguageSwitcher from "@/components/LanguageSwitcher";
+
 import { Briefcase } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
 
@@ -128,8 +128,7 @@ export default function ExperiencePage() {
                 <div className="absolute bottom-[-20%] right-[-10%] w-[60%] h-[60%] bg-cyan-900/10 rounded-full blur-[120px]" />
             </div>
 
-            {/* Language Switcher */}
-            <LanguageSwitcher />
+
 
             <div className="relative z-10 w-full flex justify-center px-6 py-24 pb-32">
                 <div className="w-full max-w-6xl">

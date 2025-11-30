@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import Navigation from "@/components/Navigation";
 import Scene from "@/components/Scene";
 import ParticleSphere from "@/components/ParticleSphere";
-import LanguageSwitcher from "@/components/LanguageSwitcher";
+
 import { useLanguage } from "@/contexts/LanguageContext";
 import { User, Code, GraduationCap, Heart, Mail, Download, Sparkles, Zap, Database, Server, Rocket, Users, Smartphone, Layout } from "lucide-react";
 
@@ -46,8 +46,7 @@ export default function AboutPage() {
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[40%] h-[40%] bg-pink-900/10 rounded-full blur-[120px]" />
             </div>
 
-            {/* Language Switcher */}
-            <LanguageSwitcher />
+
 
             <div className="relative z-10 w-full flex justify-center px-6 py-32 pb-32 pl-0 md:pl-64">
                 <div className="w-full max-w-7xl">
